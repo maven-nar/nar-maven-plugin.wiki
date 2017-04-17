@@ -20,6 +20,8 @@ code, because anyone else building your code will then also need to build
 
 ## Running the integration tests
 
+Clone this repository, and then from the working directory, run:
+
 ```
 mvn -Prun-its
 ```
