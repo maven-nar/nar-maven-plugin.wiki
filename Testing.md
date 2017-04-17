@@ -18,6 +18,12 @@ Note that this approach is recommended only for testing, not for production
 code, because anyone else building your code will then also need to build
 `nar-maven-plugin` beforehand as well.
 
+## Running the integration tests
+
+```
+mvn -Prun-its
+```
+
 ## Running a specific integration test
 
 Call ```mvn -Prun-its -Dinvoker.test=<directory-name>``` where ```<directory-name>``` is something like ```it0003-jni```.
