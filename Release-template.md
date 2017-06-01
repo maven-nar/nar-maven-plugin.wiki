@@ -1,1 +1,1 @@
-For new releases of the NAR plugin, we have a script `release-notes.sh` in the root directory of the repository. Release announcements are sent to the NAR mailing list, as well as pasted into the Release Notes section of the release here on GitHub.
+For new releases of the NAR plugin, we use a script `release-notes.sh` in the root directory of the repository. Release announcements are sent to the NAR mailing list, as well as pasted into the Release Notes section of the release here on GitHub.
