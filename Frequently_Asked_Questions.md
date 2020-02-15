@@ -10,8 +10,7 @@ to the community, since he no longer has time to maintain it.
 #### Q: Is the NAR project being actively maintained?
 
 **A:**
-Somewhat. It was rather dormant until 2013, but now has two sporadically-active maintainers ([@ctrueden](https://github.com/ctrueden) and [@GregDomjan](https://github.com/GregDomjan)), with [a few other people](https://github.com/maven-nar?tab=members) participating in the
-development as well.
+Only a little. It was rather dormant until 2013, but now has a sporadically-active maintainer ([@GregDomjan](https://github.com/GregDomjan)), with [a few other people](https://github.com/maven-nar?tab=members) participating in the development as well.
 
 _We are actively seeking co-maintainers, as well as more people pledged to offer community support on GitHub and via the mailing list._
 
